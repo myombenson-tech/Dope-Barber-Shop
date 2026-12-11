@@ -1,0 +1,162 @@
+﻿@model Dope_App.Models.LoginViewModel
+@{
+    ViewBag.Title = "Login Page";
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Login | Dope!</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/Content/dope.css">
+    <style>
+        @@media (max-width: 767.98px) {
+            main .btn-group {
+                display: block !important;
+                flex-direction: column !important;
+                width: 100% !important;
+            }
+
+                main .btn-group > div {
+                    width: 100% !important;
+                    max-width: 100% !important;
+                    flex: 0 0 100% !important;
+                }
+                    main .btn-group > div:first-child {
+                        min-height: 240px !important;
+                        background-size: cover !important;
+                        background-position: center !important;
+                        border-radius: 5px 5px 0 0 !important;
+                    }
+
+                        main .btn-group > div:first-child > div {
+                            margin-left: 0 !important;
+                            padding: 20px !important;
+                            text-align: center !important;
+                        }
+                        main .btn-group > div:first-child img {
+                            margin-left: 0 !important;
+                        }
+                        main .btn-group > div:first-child h4 {
+                            font-size: 2.2rem !important;
+                        }
+            main .ms-5 {
+                margin-left: 0 !important;
+            }
+
+            main .form.ms-5 {
+                padding: 0 10px !important;
+            }
+            main .btn-group > div:last-child > h4,
+            main .btn-group > div:last-child > h6 {
+                text-align: center !important;
+            }
+            main .form-check {
+                display: flex !important;
+                justify-content: center !important;
+            }
+
+            main .form-check-input {
+                margin-left: 0 !important;
+                margin-right: 8px !important;
+            }
+            #eye-toggle {
+                margin-left: 0 !important;
+                right: 15px !important;
+            }
+            main .container-fluid.mt-5 {
+                margin-top: 1rem !important;
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+        }
+    </style>
+</head>
+<body style="background-color: rgba(17, 17, 17, 0.767);" class="text-light">
+    <main>
+        <div class="container-fluid mt-5">
+            <div class="container rounded bg-dark p-0">
+                <div class="row">
+                    <div class=" btn-group">
+                        <div class="col-12 col-md-6" style="background-image: url(../../kutz_Images/homeImage.jpg); border-radius: 5px;">
+                            <div class="mt-5 p-3 ms-5">
+                                <img src="~/kutz_Images/logo_trans.png" width="90" height="90" class="img-circle shadow text-center" alt="logo"
+                                     style="text-align: center; margin-left: 30%;" />
+                                <h4 class="display-1 fw-bold text-light">Welcome back!</h4>
+                                <h6 class="text-danger" style="font-style: italic; font-size: 20px;">Login to access your dashboard</h6>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6 p-3">
+                            <h4 class="fw-bold display-5 text-light ms-5">Login</h4>
+                            <h6 class="text-danger ms-5">Enter your account details</h6>
+                            <form action="/Account/Login" method="post">
+                                @Html.AntiForgeryToken()
+                                @Html.ValidationSummary("", new { @class = "text-danger" })
+                                <div class="form ms-5">
+                                    <div class="form-floating mb-3">
+                                        <input type="email" name="Email" id="email" class="form-control bg-dark-subtle" placeholder="Email" required
+                                               style="height: 5px; border-radius: 50px;" />
+                                        <label for="email"><i class="bi bi-envelope"></i> Email</label>
+                                    </div>
+
+                                    <div class="form-floating mb-3">
+                                        <input type="password" name="Password" id="password" class="form-control bg-dark-subtle" placeholder="Password" required
+                                               style="border-radius: 50px;" />
+                                        <label for="password"><i class="bi bi-lock"></i> Password</label>
+                                        <div class="bi bi-eye text-dark" id="eye-toggle"
+                                             style="position: absolute; margin-left: 90%; cursor: pointer; bottom: 25%;">
+                                        </div>
+                                    </div>
+                                    <div class="container-fluid">
+                                        <div class="row text-center">
+                                            <div class="col-12 col-md-6 form-check mb-3">
+                                                <input type="checkbox" name="check" id="check" class="form-check-input ms-5">
+                                                <label class="form-check-label" for="check">Remember me</label>
+                                            </div>
+                                            <div class="col-12 col-md-6">
+                                                <a href="#" class="primary" style="text-decoration: none;">Forgot password?</a>
+                                            </div>
+                                            <h6 id="result" class=" text-center"></h6>
+                                        </div>
+                                        <div class="mt-3">
+                                            <button type="submit" id="login" class="btn btn-danger w-100" style="border-radius: 50px; text-decoration: none;">Login <i class="bi bi-box-arrow-in-right"></i></button>
+                                        </div><hr style="border: 1px solid red;" />
+                                        <div class="text-center">
+                                            <span>Don't have account?</span>
+                                            <span>
+                                                <a href="@Url.Action("Register", "Account")" style="text-decoration: none;">Sign up</a>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+           function eye(inputid, eyeid) {
+               const input = document.getElementById(inputid);
+               const eye = document.getElementById(eyeid);
+               eye.addEventListener('click', function () {
+                   if (input.type === "password") {
+                       input.type = "text";
+                   } else {
+                       input.type = "password";
+                   }
+               });
+           }
+           eye("password", "eye-toggle");
+          
+        </script>
+    </main>
+</body>
+</html>

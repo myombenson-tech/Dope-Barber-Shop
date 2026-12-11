@@ -1,0 +1,230 @@
+﻿
+#home-body{
+    position: relative;
+    max-height: 100vh;
+    z-index: 0;
+    margin: 0;
+}
+    #home-body::before{
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: url("../kutz_Images/homeImage.jpg");
+        background-position: center;
+        background-repeat: no-repeat;
+       filter: blur(0px);
+        z-index: -1;
+    }
+    .navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: red !important;
+    border-bottom: 2px solid red;
+}
+    #classic{
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+    #kutz{
+        font-family:'Lucida Sans Unicode';
+    }
+    #contact-body{
+        text-decoration: none;
+        background-color: black;
+    }
+    html{
+        scroll-behavior: smooth;
+    }
+    section{
+        scroll-margin-top: 90px;
+    }
+/*index-main Section*/
+    #step-in {
+                font-family: 'Audiowide', cursive;
+                color: white;
+                font-size: 60px;
+            }
+
+            #walk-out {
+                font-family: 'Metal Mania', cursive;
+                color: red;
+            }
+/*New Appointment main Secrtion*/
+            #container-fluid{
+           background-color: black;
+           padding: 10px;
+           color: white;
+           border: 0.2px solid red;
+           border-radius: 20px;
+       }
+       main{
+           background-color: black;
+       }
+       #form, #preview{
+           border: 1px solid gray;
+           border-radius: 10px;
+           padding: 10px;
+       }
+       body{
+           background-color: black;
+       }
+       #main-text{
+           font-family: 'Metal Mania', cursive;
+           letter-spacing: 20px;
+       }
+    @media (max-width: 767px) {
+/*index media Section*/
+            #service .card {
+                width: 48% !important;
+            }
+            #text1{
+                font-size: small;
+            }
+            #text{
+                font-size: 12px;
+            }
+            #service, #service .container {
+                padding-left: 4px !important;
+                padding-right: 4px !important;
+            }
+
+            #service .row {
+                --bs-gutter-x: 0;
+                margin-left: 0 !important;
+                margin-right: 0 !important;
+            }
+
+            #service .card {
+                width: calc(50% - 6px) !important;
+                flex: 0 0 calc(50% - 6px) !important;
+                max-width: calc(50% - 6px) !important;
+                margin-bottom: 8px !important;
+                padding: 6px !important;
+            }
+
+            #service .card img {
+                height: 110px !important;
+                object-fit: cover;
+            }
+
+            #service .card .card-body {
+                padding: 8px 4px 4px 4px !important;
+            }
+
+            #service .card .card-title {
+                font-size: 0.95rem !important;
+                margin-bottom: 6px !important;
+            }
+
+            #service .card h6 {
+                font-size: 0.85rem !important;
+            }
+            #indexbtn{
+                padding: 5px;
+                font-size: small;
+
+            }
+            #home-content {
+                position: relative;
+            }
+
+            #home-content::before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                backdrop-filter: blur(4px);
+                background: rgba(0, 0, 0, 0.35);
+                z-index: 0;
+            }
+
+            #home-content > * {
+                position: relative;
+                z-index: 1;
+            }
+
+            #text1 {
+                font-size: 30px;
+            }
+
+            #text {
+                font-size: 12px !important;
+            }
+             #step-in {
+                font-family: 'Audiowide', cursive;
+                color: white;
+                font-size: 20px;
+            }
+
+            #walk-out {
+                font-family: 'Metal Mania', cursive;
+                color: red;
+            }
+/*Contact media Sectioin*/
+            .row .container.text-bg-dark {
+                padding: 20px !important;
+                border-radius: 30px !important;
+            }
+
+            .row .container.text-bg-dark h5 {
+                margin-left: 57px !important;
+                margin-top: 8px;
+                word-break: break-word;
+            }
+/*Gallary Media Section*/
+            #body-gallary main > h4 {
+                font-size: 1.9rem !important;
+            }
+
+            #service, #service .container {
+                padding-left: 4px !important;
+                padding-right: 4px !important;
+            }
+
+                #service .card {
+                    width: calc(50% - 6px) !important;
+                    flex: 0 0 calc(50% - 6px) !important;
+                    max-width: calc(50% - 6px) !important;
+                    margin-bottom: 8px !important;
+                    padding: 6px !important;
+                }
+
+                    #service .card img {
+                        height: 110px !important;
+                        object-fit: cover;
+                    }
+
+                    #service .card .card-body {
+                        padding: 8px 4px 4px 4px !important;
+                    }
+
+                    #service .card .card-title {
+                        font-size: 0.95rem !important;
+                        margin-bottom: 6px !important;
+                    }
+
+                    #service .card .card-body > div.row > h6,
+                    #service .card .card-body > div.row > a {
+                        flex: 0 0 50% !important;
+                        max-width: 50% !important;
+                        width: 50% !important;
+                    }
+
+                    #service .card .card-body > div.row > h6 {
+                        font-size: 0.85rem !important;
+                    }
+
+                    #service .card .card-body > div.row > a {
+                        font-size: 0.85rem !important;
+                        padding: 3px 4px !important;
+                    }
+                    .container{
+                        
+                    }
+                    #service .row {
+                        --bs-gutter-x: 0;
+                        margin-left: 0 !important;
+                        margin-right: 0 !important;
+                    }
+           
+
+        }
+         
+   

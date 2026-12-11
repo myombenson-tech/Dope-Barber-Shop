@@ -1,0 +1,50 @@
+﻿
+@{
+    ViewBag.Title = "AdminLayout";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Admin | dopebarbar</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Metal+Mania&display=swap" rel="stylesheet">
+   
+</head>
+<body class="text-bg-dark">
+    <nav class="nav text-bg-light p-3 sticky-top">
+        <div class="container-fluid">
+            <div container>
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-auto">
+                        <div class="navbar-brand">
+                            <span class="display-6 fw-bold">DOPE<span class="text-danger" style="text-shadow: 0 0 20px;">!</span></span>
+                        </div>
+
+                    </div>
+                    <div class="col-auto">
+                        <div>
+                            <a href="@Url.Action("Index", "Barbers")" style="text-decoration: none; color: green; font-size: 20px;"> Barbers</a>
+                            <a href="@Url.Action("Index", "Services")" class="ms-3" style="text-decoration: none; color: green; font-size: 20px;"> Services</a>
+                            <a href="@Url.Action("Index", "Appointments")" class="ms-3" style="text-decoration: none; color: green; font-size: 20px;">Appointments</a>
+                            <a href="@Url.Action("Index", "Reviews")" class="ms-3" style="text-decoration: none; color: green; font-size: 20px;">Reviews</a>
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <span class=" fw-bold" style="font-size: 30px;"> Welcome, Admin</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="p-5">
+        @RenderBody()
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,205 @@
+﻿@{
+    var action = ViewContext.RouteData.Values["action"].ToString();
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Mogra&display=swap" rel="stylesheet">        
+        <link rel="stylesheet" href="~/Content/dope.css">
+    <style>
+        @@media(max-width: 576px){
+            .btn-group{
+                margin-top: 10px;
+            }
+            #class, #mark{
+                font-size: small;
+            }
+            #logoimg{
+                width: 40px;
+                height: 50px;
+            }
+            #mstbtn{
+                font-size: small;
+                padding: 10px;
+
+            }
+            .navbar-toggler{
+                font-size: small;
+            }
+            #classic, #mark{
+                font-size: 25px;
+            }            
+            #barbar{
+                font-size: small;
+            }
+           
+        }
+        #mark {
+            font-family: 'Mogra', cursive;
+            font-weight: 400;
+            letter-spacing: 1px;
+        }
+
+        #step-in {
+                font-family: 'Audiowide', cursive;
+                color: white;
+                font-size: 25px;
+            }
+
+        #mark {
+            color: red;
+            text-shadow: 0 0 10px red;
+        }        
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg text-bg-dark sticky-top px-4 vh-10 toggle-end" id="navbar" style="margin-top: 3px;">
+            <a class="navbar-brand text-light d-flex align-items-center" href="#home">
+                <img id="logoimg" src="~/kutz_Images/logo_trans.png"
+                     width="80" height="100" alt="kutz logo">
+                <div class="d-flex flex-column ms-2">
+                    <div class="d-flex align-items-center">
+                        <span id="classic" class="display-6 fw-bold">DOPE</span>
+                        <span id="mark" class="text-danger display-5 fw-bold"
+                              style="text-shadow: 0 0 10px;">!</span>
+                    </div>
+                    <span class="text-danger" id="barbar">BARBER SHOP</span>
+                </div>
+            </a>
+            <div class="order-lg-last">
+                <a href="#newAppointment" class="btn  btn-outline-danger  ma-1" id="mstbtn" style="border-radius: 50px; width: 100%;">Book Appointment now</a>
+            </div>
+            <button type="button" class="navbar-toggler bg-light " style="color: white;" data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-label="Toggle Navigation"
+                    aria-expanded="false">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class=" list-unstyled collapse navbar-collapse toggle-end" id="navbarMenu">
+                <ul class="navbar-nav gap-2 mx-auto ">                  
+                    <li>
+                        <a class="nav-link text-light" href="#service">
+                            Our Services
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link text-light" href="#about">
+                            About
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link text-light" href="#contact">
+                            Contact
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link text-light" href="#review">
+                            Review
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link text-light" href="#gallary">
+                            Gallary
+                        </a>
+                    </li>                    
+                    <li>
+                        <a class="nav-link text-light" href="#newAppointment">
+                            Appointment
+                        </a>
+                    </li>
+                </ul>
+            </div>
+       </nav>
+
+        @RenderBody()
+
+    <footer id="footer" class="container-fluid text-bg-dark py-4 " style="color: lightgray;">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <span class="text-light fw-bold fs-4">Dope<span class="text-danger">!</span></span>
+                    <div class="text-bg-dark">
+                        <span style="color: lightgrey;">
+                            Sharp cuts. Clean lines. Zero stress. Our barbers blend old-school skill with fresh, modern style, so you always leave looking your best. we take pride in every detail.
+                        </span>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <p class="text-danger fw-bold fs-4">Quick Links</p>
+                    <ul class="list-unstyled text-bg-dark" style="text-decoration: none;">
+                        <li>
+                            <a href="#service" style="text-decoration: none;" class="text-success">
+                                <i class=" bi bi-arrow-right"></i>
+                                Services
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#about" class="text-success" style="text-decoration: none;">
+                                <i class=" bi bi-arrow-right"></i>
+                                About
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#contact" class="text-success" style="text-decoration: none;">
+                                <i class=" bi bi-arrow-right"></i>
+                                Contact
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#gallary" class="text-success" style="text-decoration: none;">
+                                <i class=" bi bi-arrow-right"></i>
+                                Gallary
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3" style="color: lightgray;">
+                    <p class="text-danger fw-bold fs-4">Opening Hours</p>
+                    <span>Monday to Saturday: <i class="text-danger">9:00 AM</i> to <i class="text-danger">8:00 PM</i></span><br />
+                    <span>Sunday: Closed</span>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3" style="color: lightgray;">
+                    <p class="text-danger fw-bold fs-4">Support & Contact</p>
+                    <div>
+                        <span class="bi bi-geo-alt"> JOSTUM Mini-Market, Makurdi</span><br>
+                        <span class="bi bi-telephone"> +234 9044745640 </span><br>
+                        <span class="bi bi-envelope"> dopehaircuts@gmail.com</span><br />
+                        <div>
+                            Follow us on <br />
+                            <a href="https://myfacebooklinkhere" target="_blank"><i class="bi bi-facebook text-primary"></i></a>
+                            <a href="https://myinstagramlinkhere" target="_blank"><i class="bi bi-instagram text-warning"></i></a>
+                            <a href="https://mytiktoklinkhere" target="_blank"><i class="bi bi-tiktok text-light"></i></a>
+                            <a href="https://mytwitterlinkhere" target="_blank"><i class="bi bi-twitter text-secondary"></i></a>
+                            <a href="https://wa.me/2347051801376" target="_blank"><i class="bi bi-whatsapp text-success"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr style="width: 100%;  height: 1px; background-color: grey;">
+            <div class="text-center">
+                <p style="color: lightgrey;">
+                    &copy; 2026 <span class="text-light">Dope</span>
+                    <span class="text-danger fw-bold" id="Kutz">!</span>. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
+
+
+
+
+
+
+
+
+

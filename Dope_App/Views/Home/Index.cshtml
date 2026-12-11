@@ -1,0 +1,617 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dopebarbar -more than just a haircut</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Metal+Mania&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/Content/dope.css">
+</head>
+<body class="text-light bg-dark">
+    <main>
+        <section id="home">
+            <div id="home-body" class="p-3">
+                <div id="home-content" class="container-fluid ">
+                    <div class=" row g-0 vh-50">
+                        <div id="home-text-content"
+                             class=" p-3 col-12 col-md-6 text-white p-3 d-flex flex-column justify-content-center">
+                            <h1 id="step-in" class="display-1 fw-semibold text-light">
+                                Step In Tired.<br /> <span id="walt-out" class="text-danger">
+                                    Walk Out Sharp.
+                                </span>
+                            </h1>
+                            <p class=" dispaly-3 fw-semibold text-dark">
+                                <span id="text" class=" fw-semibold fs-5 text-light" style="font-family:'Adobe Fan Heiti Std';">
+                                    <i class="bi bi-check text-success"></i>
+                                    Premium haircuts,<br /> <i class="bi bi-check text-success"></i> beard grooming and more<br /> <i class="bi bi-check text-success"></i> all in one place, for the modern man.
+                                </span><br>
+                            </p>
+                            <a href="#newAppointment" target="_self" id="indexbtn" class="btn btn-danger w-50 mt-3" style="border-radius: 50px;">
+                                Book Appointment <i class="bi bi-arrow-down"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Our Services Sessioin-->
+
+        <section id="services">
+            <div id="service" class="container-fluid py-2 mt-3">
+                <div class="container">
+                    <h2 id="main-text" class="text-light text-center fw-bold p-2" style="border-bottom: 2px solid red; border-radius: 10px;">Our Services</h2>
+                </div>
+                <div class="container">
+                    <div class="row my-4">
+                        <div class="row" style="justify-content: space-between; text-align: center;">
+                            <div class="card col-12 col-md-6 col-lg-3 p-2 mt-2 text-bg-dark " style="width:250px; box-shadow: 0 0 10px gray;">
+                                <img class="card-img-top" src="~/kutz_Images/home_sketches/img1.png" height="200" alt="Card image">
+                                <div class="card-body">
+                                    <h4 class="card-title text-center text-light fw-bold">Haircut</h4>
+                                    <h6 class="fw-bold  text-center text-danger  p-2 rounded" style="background-color: rgba(17, 17, 17, 0.767);">Price N2,000</h6>
+                                </div>
+                            </div>
+                            <div class="card col-12 col-md-6 col-lg-3 p-2 mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                <img class="card-img-top" src="~/kutz_Images/home_sketches/img2.png" height="200" alt="Card image">
+                                <div class="card-body">
+                                    <h4 class="card-title text-center fw-bold">Beard Trim</h4>
+                                    <h6 class="fw-bold  text-center text-danger  p-2 rounded" style="background-color: rgba(17, 17, 17, 0.767);">Price N1,000</h6>
+
+                                </div>
+                            </div>
+                            <div class="card col-12 col-md-6 col-lg-3 p-2 mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                <img class="card-img-top" src="~/kutz_Images/home_sketches/img4.png" height="200" alt="Card image">
+                                <div class="card-body">
+                                    <h4 class="card-title text-center fw-bold">Hair Styles</h4>
+                                    <h6 class="fw-bold  text-center text-danger  p-2 rounded" style="background-color: rgba(17, 17, 17, 0.767);">Price N1,500</h6>
+                                </div>
+                            </div>
+                            <div class="card col-12 col-md-6 col-lg-3 p-2 mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                <img class="card-img-top" src="~/kutz_Images/home_sketches/img3.png" height="200" alt="Card image">
+                                <div class="card-body">
+                                    <h4 class="card-title text-center fw-bold">Premium Cuts</h4>
+                                    <h6 class="fw-bold  text-center text-danger  p-2 rounded" style="background-color: rgba(17, 17, 17, 0.767);">Price N3,500</h6>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+           
+        </section>
+
+        <!--About Session-->
+        <secion id="about" class="mt-3">
+                <div class="container-fluid">
+                    <div class="container justify-content-center">
+                        <h3 id="main-text" class="text-center fw-bold p-2" style="border-bottom: 2px solid red; border-radius: 10px;">About us</h3>
+                        <span class=" d-block text-center text-secondary" style="font-style: italic; text-align: center;">Where every cut is craft</span>
+                    </div>
+                    <div class="container w-100 justify-content-center mt-3">
+                        <div class="row g-4">
+                            <div class=" col-12 col-md-6">
+                                <div class="card flex-fill text-bg-dark" style="border: 1px solid grey;">
+                                    <div class="card-header text-danger fw-semibold">Our Story</div>
+                                    <div class="card-body"><strong>Dope<span class="fw-bold text-danger">!</span></strong> (Barber shop) started in 2026 with one goal: to give every man in Makurdi a sharp, clean cut he is proud of. What began as a small shop is now a place where people come back because they feel welcome. We mix old-school skill with fresh, modern style, and we do it with respect for every client who sits in our chair.</div>
+                                </div>
+
+                                <div class="card flex-fill mt-3 text-bg-dark" style="border: 1px solid grey;">
+                                    <div class="card-header text-danger fw-semibold">Our Goal</div>
+                                    <div class="card-body">To become <strong>Jostum's</strong> go-to barbershop, known for sharp cuts, clean grooming, and a welcoming space. We want every client to leave looking his best, and to come back because he trusts us with his style.</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 ">
+                                <div class="card text-bg-dark" style="border: 1px solid grey;">
+                                    <div class="card-header">
+                                        <span class="text-danger fw-semibold">Our Shop</span>
+                                        <img src="~/kutz_Images/our_shop.jpg" class="img-fluid w-100" style="height: 300px; object-fit: cover;" alt="Shop photo" />                                 <div class="card-body">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-12 mt-5 ">
+                                <div class="card text-bg-dark" style="border: 1px solid grey;">
+                                    <div class="card-header">
+                                        <span class="text-danger fw-semibold">Why choose us</span>
+                                    </div>
+                                    <div class="card-body">
+                                        <ul class="list-unstyled list-group  style=" border 1px solid grey;">
+                                            <li class="list-group-item text-bg-dark"><strong><i class="bi bi-check text-danger"></i> Skilled Barbers:</strong> Years of hands-on experience with every hair type, from crisp fades to clean lineups and sharp beard work.</li>
+                                            <li class="list-group-item text-bg-dark"><i class="bi bi-check text-danger"></i><strong>Clean and Safe:</strong> Every tool is sterilized before each client, so you sit down with peace of mind.</li>
+                                            <li class="list-group-item text-bg-dark"><i class="bi bi-check text-danger"></i><strong> Your Style, Your Way:</strong> We listen first, then cut. You get the look you want, not what we assume.</li>
+                                            <li class="list-group-item text-bg-dark"><i class="bi bi-check text-danger"></i><strong> Fair Prices:</strong>  Premium quality at a price that makes sense, with no hidden charges.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <div>
+            </div>
+            <div class="mt-5">
+                <h3 class="text-center display-5" style="letter-spacing: 15px;">Meet our Barbers</h3>
+                <div class="container-fluid">
+                    <div class="container">
+                        <div class="row my-4">
+                            <div class="col-6 col-md-3 text-center">
+                                <div class="text-center p-2" style="align-content: center;">
+                                    <img src="~/kutz_Images/Barbers/barber1.png" class="rounded-circle shadow"
+                                         style="width: 150px; height: 150px; object-fit: cover;" alt="Courage" />
+                                    <h4 class="text-light" style="background-color: rgba(17, 17, 17, 0.767); border-radius: 50px;">Courage <span class="text-danger" style="font-size: small;">Owner</span> </h4>
+
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3 text-center">
+                                <div class="text-center p-2" style="align-content: center;">
+                                    <img src="~/kutz_Images/Barbers/barber2.png" class="rounded-circle shadow"
+                                         style="width: 150px; height: 150px; object-fit: cover;" alt="Courage" />
+                                    <h4 class="text-light" style="background-color: rgba(17, 17, 17, 0.767); border-radius: 50px;">Gabriel </h4>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3 text-center">
+                                <div class="text-center p-2" style="align-content: center;">
+                                    <img src="~/kutz_Images/Barbers/barber3.png" class="rounded-circle shadow"
+                                         style="width: 150px; height: 150px; object-fit: cover;" alt="Courage" />
+                                    <h4 class="text-light" style="background-color: rgba(17, 17, 17, 0.767); border-radius: 50px;">Cletus </h4>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3 text-center">
+                                <div class="text-center p-2" style="align-content: center;">
+                                    <img src="~/kutz_Images/Barbers/barber4.png" class="rounded-circle shadow"
+                                         style="width: 150px; height: 150px; object-fit: cover;" alt="Courage" />
+                                    <h4 class="text-light" style="background-color: rgba(17, 17, 17, 0.767); border-radius: 50px;">Simon </h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+               
+            </div>
+        </secion>
+
+        <!--Contact Session-->
+        <section id="contact" class="mt-3">
+            <div>
+                <div class="container">
+                    <h3 id="main-text" class="text-center fw-bold p-2" style="border-bottom: 2px solid red; border-radius: 10px;">Contact us</h3>
+                    <span class=" d-block text-center text-secondary" style="font-style: italic; text-align: center;">Send us a message</span>
+                </div>
+                <div class="container-fluid" style="background-image: url(../../kutz_Images/homeImage.jpg)">
+                    <div class="conatainer justify-content-center">
+                        
+                        <div class="row my-4">
+                            <div class="col-12 col-sm-6 col-md-3 mt-2">
+                                <div class="container text-bg-dark" style="border-radius: 50px; padding: 30px;">
+                                    <div>
+                                        <i class="bi bi-telephone-fill p-3 text-primary " style="font-size: large; padding: 20px; border: 1px solid blue; border-radius: 100px; margin-right: 5px;"></i><span class="fw-bold fs-3">Phone</span>
+                                        <h5 class="text-danger ms-5" style="font-size: small;"> 0904 474 5640</h5><br />
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-3 mt-2">
+                                <div class="container text-bg-dark" style="border-radius: 50px; padding: 30px;">
+                                    <div>
+                                        <i class="bi bi-envelope-fill p-3 text-warning" style="font-size: large; padding: 20px; border: 1px solid yellow; border-radius: 100px; margin-right: 5px;"></i><span class="fw-bold fs-3">Email</span>
+                                        <h5 id="eemail" class="text-danger ms-5" style="font-size: small;"> dopehaircuts@gmail.com</h5><br />
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-3 mt-2">
+                                <div class="container text-bg-dark" style="border-radius: 50px; padding: 30px;">
+                                    <div>
+                                        <a href="https://wa.me/2347051801376" target="_blank" style="text-decoration: none;">
+                                            <i class="bi bi-whatsapp p-3 text-success" style="font-size: large; padding: 20px; border: 1px solid green; border-radius: 100px; margin-right: 5px;"></i><span class="fw-bold fs-3 text-light">WhatsApp</span>
+                                            <h5 class="text-danger ms-5" style="font-size: small;"> +234 705 180 1376</h5><br />
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-3 mt-2">
+                                <div class="container text-bg-dark" style="border-radius: 50px; padding: 30px;">
+                                    <div>
+                                        <i class="bi bi-geo-alt-fill p-3 text-danger" style="font-size: large; padding: 20px; border: 1px solid red; border-radius: 100px; margin-right: 5px;"></i><span class="fw-bold fs-3">Location</span>
+                                        <h5 class="text-danger ms-5" style="font-size: small;">Mini-Market Jostum, Makurdi.</h5><br />
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-3 mt-2">
+                                <div class="container text-bg-dark" style="border-radius: 50px; padding: 30px;">
+                                    <div>
+                                        <i class="bi bi-clock p-3 text-info" style="font-size: large; padding: 20px; border: 1px solid aqua; border-radius: 100px; margin-right: 5px;"></i><span class="fw-bold  fs-5">Opening Hours</span>
+                                        <h5 class="text-secondary ms-5" style="font-size: small;">Monday to Saturday <i class="text-danger">9:00 AM</i> to <i class="text-danger">8:00 PM</i></h5>
+                                        <h5 class="ms-5" style="font-size: small;">Sunday: Closed.</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            @* Review Section *@
+            <section id="review">
+                <div class="container-fluid">
+                    <div class="conatainer">
+                        <div class="row">
+                            <div class="col-12 col-md-6 mt-2"
+                                 style="border: 0.2px solid red; border-radius: 10px;">
+                                <div style="background-color: black; padding: 20px; border-radius: 20px;">
+                                    <form action="@Url.Action("Review", "Home")" method="post">
+                                        <h4 class="display-5 fw-semibold text-light">Review<span class="text-danger">Form</span></h4>
+                                        <h6 class="text-secondary">Send us a review about our services</h6>
+                                        <div class="form">
+                                            <div class="form-floating mb-3 mt-2">
+                                                <input type="text" name="Name" id="name" class="form-control bg-dark-subtle"
+                                                       placeholder="Name" required style="border-radius: 50px;" />
+                                                <label for="Name" class="bi bi-person"> Name</label>
+                                            </div>
+
+                                            <div class="form-floating mb-3 mt-2">
+                                                <input type="email" name="Email" id="email" class="form-control bg-dark-subtle"
+                                                       placeholder="Email" style="border-radius: 50px;" />
+                                                <label for="Email" class="bi bi-envelope"> Email</label>
+                                            </div>
+                                            <div class="form-floating mb-3 mt-2">
+                                                <textarea type="text" name="Message" placeholder="How did we serve you" class="form-control bg-dark-subtle" required
+                                                          style="border-radius: 50px;"></textarea>
+                                                <label for="Message" class="bi bi-chat"> How did we serve you</label>
+                                            </div>
+                                        </div>
+                                        <button type="submit" class="btn btn-danger w-100" style="border-radius: 50px;"><i class="bi bi-send"></i> Send Review</button>
+                                    </form>
+                                    <div class="mt-3">
+                                        @if (TempData["err"] != null)
+                                        { <div class="alert alert-danger">@TempData["err"]</div> }
+                                        @if (TempData["reviewSuccess"] != null)
+                                        { <div class="alert alert-success">@TempData["reviewSuccess"]</div> }
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 mt-2 ms-0"
+                                 style="border: 0.2px solid red; border-radius: 10px;">
+                                <div class="card" style="background-color: black; padding: 20px; border-radius: 20px;">
+                                    <img src="~/kutz_Images/Cornrows.jpg" height="200" class="card-image-top" alt="location" />
+                                    <div class="card-body mt-4">
+                                        <h4 class="fw-bold  fs-5 text-danger"><i class="bi bi-geo-alt-fill p-3 text-danger" style="font-size: large; padding: 20px; border: 1px solid red; border-radius: 100px; margin-right: 5px;"></i>Visit Us</h4>
+                                        <h5 class="text-light ms-5">Shop5 Mini-Market Jostum, Makurdi.</h5><hr style="border: 1px solid red;" />
+                                        <div>
+                                            <h4 class="fw-bold fs-5 text-danger ">Follow Us</h4>
+                                            <div class="container-fluid">
+                                                <div class="container">
+                                                    <div class="row">
+                                                        <div class="col-3 mt-4">
+                                                            <a href="https://myfacebooklinkhere" target="_blank">
+                                                                <i class="bi bi-facebook p-2 rounded-circle text-bg-primary"></i>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-3 mt-4">
+                                                            <a href="https://myinstagramlinkhere" target="_blank">
+                                                                <i class="bi bi-instagram p-2 rounded-circle text-bg-warning "></i>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-3 mt-4">
+                                                            <a href="https://mytiktoklinkhere" target="_blank">
+                                                                <i class="bi bi-tiktok p-2 rounded-circle text-bg-dark"></i>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-3 mt-4">
+                                                            <a href="https://mytwitterlinkhere" target="_blank">
+                                                                <i class="bi bi-twitter p-2 rounded-circle text-bg-secondary"></i>
+                                                            </a>
+                                                        </div>                                                       
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+        <!--Gallary Session-->
+        <section id="gallary" class="mt-3">
+            
+                <div id="service" class="container-fluid py-2">
+
+                    <div class="container">
+                        <h3 id="main-text" class="text-center fw-bold p-2" style="border-bottom: 2px solid red; border-radius: 10px;">Gallary</h3>
+                        <span class=" d-block text-center text-secondary" style="font-style: italic; text-align: center;">Make your top pick</span>
+                        <div class="row my-4">
+                            <div class="row" style="justify-content: space-between; text-align: center;">
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 text-bg-dark " style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Cornrows.jpg" height="150" width="200" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center text-light fw-bold">Cornrows</h4>
+                                       
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Caesar cut.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Caesar cut</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Burst Fade Mohawk.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold"> Fade Mohawk</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2  text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Buzz Cut.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Buzz Cut</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Pompadour.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Pompadour</h4>
+                                       
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Side part.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Side part</h4>
+                                       
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Textured Crop.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Textured Crop</h4>
+                                       
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Twists.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Twists</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Waves.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Waves</h4>
+                                        
+                                    </div>
+                                </div>
+                                @* repeatition of thesame images *@
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 text-bg-dark " style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Cornrows.jpg" height="150" width="200" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center text-light fw-bold">Cornrows</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Caesar cut.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Caesar cut</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Burst Fade Mohawk.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold"> Fade Mohawk</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2  text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Buzz Cut.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Buzz Cut</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Pompadour.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Pompadour</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Side part.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Side part</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Textured Crop.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Textured Crop</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Twists.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Twists</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Waves.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Waves</h4>
+                                        
+                                    </div>
+                                </div>
+
+                                @* Repeatition of thesame images *@
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 text-bg-dark " style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Cornrows.jpg" height="150" width="200" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center text-light fw-bold">Cornrows</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Caesar cut.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Caesar cut</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Burst Fade Mohawk.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold"> Fade Mohawk</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2  text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Buzz Cut.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Buzz Cut</h4>
+                                       
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Pompadour.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Pompadour</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Side part.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Side part</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Textured Crop.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Textured Crop</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Twists.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Twists</h4>
+                                        
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-6 col-lg-3 p-2 g-4  mt-2 text-bg-dark" style="width:250px; box-shadow: 0 0 10px gray;">
+                                    <img class="card-img-top" src="~/kutz_Images/Waves.jpg" height="150" alt="Card image">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-center fw-bold">Waves</h4>
+                                        
+                                    </div>
+                                </div>
+                            </div><!--row-end-->
+                        </div>
+                    </div><!--Container-end-->
+                </div>
+        </section>
+
+        <!--New Appointment Session-->
+        <section id="newAppointment" class="mt-3 mb-4">
+                <div class="container">
+                    <h3 id="main-text" class="text-center fw-bold p-2" style="border-bottom: 2px solid red; border-radius: 10px;">Appointment</h3>
+                    <span class=" d-block text-center text-secondary" style="font-style: italic; text-align: center;">Book an appointment with us today!</span>
+                </div>
+                <div class="container-fluid mt-3" id="container-fluid">
+                    <div class="container">
+                        <div class="alert alert-info">
+                            <div class="">
+                                <strong>Note:</strong> <i class="bi bi-info-circle"></i> <br /> Services are <strong>ONLY</strong> available from <span class="text-danger" style="font-style: italic;">08:00 AM</span> to <span class="text-danger " style="font-style: italic;">08:00 PM</span>.
+                            </div>
+                            <div>
+                                Services are <strong>NOT</strong> available on <span class="text-danger" style="font-style: italic;">Sundays</span>.
+                            </div>
+                        </div>
+                                   @if (TempData["Error"] != null)
+                                   { <div class="alert alert-danger">@TempData["Error"]</div> }
+                                   @if (TempData["Success"] != null)
+                                   { <div class="alert alert-success">@TempData["Success"]</div> }
+                        <form method="post" action="@Url.Action("BookAppointment", "Home")" style="border: 1px solid gray; border-radius: 10px; padding: 5px;">
+                                <div class="form-floating mb-3">
+                                    @Html.DropDownList("Service_id", (SelectList)ViewBag.Services, "Select a service",
+                                            new { @class = "form-select bg-dark-subtle", style = "border-radius: 50px; ", required = "required" })
+                                    <label for="Service_id" class="ms-2"><i class="bi bi-list-check"></i> Service type</label>
+                                </div>
+                                <div class="form-floating mb-3">
+                                    @Html.DropDownList("Barber_Id", (SelectList)ViewBag.Barbers, "Select a barber",
+                                             new { @class = "form-select bg-dark-subtle", style = "border-radius: 50px;", required = "required" })
+                                    <label for="Barber_Id" class="ms-2"><i class="bi bi-person-standing"></i> Select barber</label>
+                                </div>
+                                <div class="form-floating mb-3">
+                                    <input type="date" name="Booking_Date" class="form-control bg-dark-subtle" placeholder="Select date" required
+                                           style="border-radius: 50px;" />
+                                    <label for="Booking_Date" class="ms-2"> <i class="bi bi-clock"></i> Select date</label>
+                                </div>
+                                <div class="form-floating mb-3">
+                                    <input type="time" name="Booking_Time" class="form-control bg-dark-subtle" placeholder="Select time" required
+                                           style="border-radius: 50px;" />
+                                    <label for="Booking_Time" class="ms-2"> <i class="bi bi-clock"></i> Select time</label>
+                                </div>
+                                <div class="form-floating mb-3">
+                                    <textarea type="text" name="User_notes" placeholder="How did we serve you" class="form-control bg-dark-subtle"
+                                              style="border-radius: 50px;"></textarea>
+                                    <label for="User_notes" class="bi bi-chat ms-2"> Notes: e.g Style reference, allergies etc</label>
+                                </div>
+                                <div class="form-floating mb-3">
+                                    <input type="text" name="User_Name" class="form-control bg-dark-subtle" placeholder="Your Name" required
+                                           style="border-radius: 50px;" />
+                                    <label for="User_Name" class="ms-2"><i class="bi bi-person"></i> Your Name</label>
+                                </div>
+                                <div class="form-floating mb-3">
+                                    <input type="email" name="User_Email" class="form-control bg-dark-subtle" placeholder="Your Email" required
+                                           style="border-radius: 50px;" />
+                                    <label for="User_Email" class="ms-2"> <i class="bi bi-envelope"></i> Your Email</label>
+                                </div>
+                                <div class="form-floating mb-3">
+                                    <input type="tel" name="Phone" class="form-control bg-dark-subtle" placeholder="Phone (Optional)"
+                                           style="border-radius: 50px;" />
+                                    <label for="Phone" class="ms-2"> <i class="bi bi-telephone"></i> Phone (Optional)</label>
+                                </div>                                
+                            <div id="btn" class="align-items-center">
+                                <button type="submit" class=" btn btn-danger text-center w-100 align-items-center"
+                                        style="border-radius: 50px; text-align: center; ">
+                                    <i class="bi bi-send"></i> Submit
+                                </button>
+                            </div>
+                            <div class="d-flex align-items-center my-3">
+                                <hr class="flex-grow-1 m-0">
+                                <span class="px-3 text-light">or</span>
+                                <hr class="flex-grow-1 m-0">
+                            </div>
+                            <div class="text-center">
+                                <a href="https://wa.me/7051801376" target="_blank" class="btn btn-success w-50"
+                                   style="border-radius: 50px;"><i class="bi bi-whatsapp"></i>Book on WhatsApp</a>
+                            </div>
+                        </form>                                                       
+                    </div>
+                   </div>                                   
+        </section>
+    </main>
+</body>
+</html>
