@@ -41,7 +41,7 @@ namespace Dope_App.Controllers
             var start = appointment.Booking_Time;
             var end = start.Add(TimeSpan.FromMinutes(service.Duration ?? 45));
             if (appointment.Booking_Date.DayOfWeek == DayOfWeek.Sunday)
-                return Back("We are closed on Sundays.");
+                return Back("We are closed on Sundays."); 
 
             var sameDay = db.Appointments.Include(a => a.Service)
                 .Where(a => a.Barber_Id == appointment.Barber_Id
